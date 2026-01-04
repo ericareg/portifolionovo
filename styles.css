@@ -1,0 +1,143 @@
+:root {
+  --bg: #0f1220;
+  --bg-soft: #151936;
+  --card: #1b2048;
+  --border: #2c3470;
+  --accent: #5c7cff;
+  --accent-soft: rgba(92,124,255,.15);
+  --text: #f3f5ff;
+  --muted: #a5aed8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at 20% 0%, #1b2048, #0f1220 60%);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #0b0e1a;
+  border-bottom: 1px solid var(--border);
+}
+
+nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1.3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 { font-size: 1.4rem; }
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 1.4rem;
+  font-weight: 500;
+}
+
+nav a:hover { color: var(--accent); }
+
+/* Sections */
+main { max-width: 1200px; margin: auto; }
+
+section {
+  padding: 5rem 1.5rem;
+}
+
+h2 {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  border-left: 4px solid var(--accent);
+  padding-left: 1rem;
+}
+
+/* Sobre */
+#sobre {
+  max-width: 850px;
+}
+
+/* Projetos */
+.projetos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 2rem;
+}
+
+.projeto-card {
+  background: linear-gradient(180deg,#1b2048,#14183a);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 18px 60px rgba(0,0,0,.5);
+  transition: transform .25s ease;
+}
+
+.projeto-card:hover { transform: translateY(-8px); }
+
+.projeto-card h3 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+/* Tags */
+.tags {
+  margin: .6rem 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.tag {
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: .35rem .7rem;
+  border-radius: 999px;
+  font-size: .75rem;
+  font-weight: 600;
+}
+
+/* Vídeos */
+.projeto-card video {
+  width: 100%;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+
+/* Botões */
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  padding: .55rem 1.2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  margin-top: .8rem;
+  font-weight: 600;
+}
+
+/* Contato */
+#contato { text-align: center; }
+
+.contato-icones img {
+  width: 40px;
+  margin: 1rem;
+  opacity: .85;
+  transition: transform .2s;
+}
+
+.contato-icones img:hover { transform: scale(1.2); }
+
+.media img {
+  width: 100%;
+  border-radius: 12px;
+  margin: .7rem 0;
+  box-shadow: 0 12px 30px rgba(0,0,0,.5);
+}
